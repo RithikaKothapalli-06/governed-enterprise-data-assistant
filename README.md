@@ -47,9 +47,10 @@ The objective was to develop a conversational data assistant that combined natur
 
 ## System Architecture
 
-This diagram provides a high-level reconstruction of the application architecture based on the documented implementation components.
-
-See [System Architecture](diagrams/system-architecture.md).
+- [System Architecture](diagrams/system-architecture.md)
+- [Agent Workflow](diagrams/agent-workflow.md)
+- [Governance and Execution Controls](diagrams/governance-controls.md)
+- [Observability Architecture](diagrams/observability-architecture.md)
 
 ## Agent Workflow
 
